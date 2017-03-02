@@ -9,8 +9,16 @@ LESSONS - Q## R## S##
 
 ***
 
-PROJECTS - P## (all projects are named P## on line 1, regardless of written filename)
-* NakedWebsite01 P01-P03
+PROJECTS - P## are project files
+* NakedWebsite01 (P01-P03)
+
+***
+
+[HERE](https://docs.google.com/document/d/1_ibFn4WXMV5d8EZBtX0MRKI2cDNIvfa2Rw6qG5HTprk/edit) is the link to my Daily Agenda
+
+[HERE](https://docs.google.com/document/d/1WXOzPCExjjWcQmJbToODG99oV9dSUt7sQX-bNESMovc/edit) is the link to my Weekly Notes
+
+***
 
  
 
